@@ -1,7 +1,7 @@
 # Vidigest default configuration
 
 # Claude model for script generation
-claude_model: "claude-sonnet-4-20250514"
+claude_model: "claude-sonnet-4-6"
 
 # Text-to-speech settings
 tts:

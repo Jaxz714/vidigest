@@ -68,7 +68,7 @@ Include 2-3 bullet points per section for the visual slides.
 Return ONLY the JSON, no markdown fences."""
 
     client = Anthropic()
-    model = config.get("claude_model", "claude-sonnet-4-20250514")
+    model = config.get("claude_model", "claude-sonnet-4-6")
 
     message = client.messages.create(
         model=model,

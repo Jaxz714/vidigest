@@ -64,7 +64,7 @@ vidigest voices --language zh
 Edit `config/default.yaml` or pass `--config` to customize:
 
 ```yaml
-claude_model: "claude-sonnet-4-20250514"
+claude_model: "claude-sonnet-4-6"
 tts:
   voice: null        # Uses language default
   rate: "+0%"

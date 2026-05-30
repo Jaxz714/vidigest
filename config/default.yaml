@@ -1,0 +1,24 @@
+# Vidigest default configuration
+
+# Claude model for script generation
+claude_model: "claude-sonnet-4-20250514"
+
+# Text-to-speech settings
+tts:
+  voice: null  # Uses language default if null
+  rate: "+0%"
+
+# Visual settings
+visualizer:
+  font_path: null  # Auto-detect system font if null
+
+# FFmpeg settings
+ffmpeg_path: "ffmpeg"
+
+# Research settings
+research:
+  max_results: 10
+  rss_feeds:
+    - "https://hnrss.org/newest"
+    - "https://feeds.arstechnica.com/arstechnica/index"
+    - "https://www.theverge.com/rss/index.xml"
